@@ -870,6 +870,10 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .playbook-grid {
+    grid-template-columns: 1fr;
+  }
+
   .contact-layout {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -894,7 +898,9 @@ img {
 
   }
 
-  .playbook-grid {
+
+
+  .card-grid {
     grid-template-columns: 1fr;
   }
 
