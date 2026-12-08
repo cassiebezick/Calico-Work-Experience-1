@@ -52,10 +52,14 @@
         <div class="hero-media">
           <img 
             class="hero-image" 
-            src="images/hero-weekly-plan.jpg" 
+            src="images/hero-weekly-desktop.jpg" 
             srcset="
-              images/hero-weekly-phones.png 1000w,
-              images/hero-weekly-desktop.png 575w
+              images/hero-weekly-phones.png 575w,
+              images/hero-weekly-desktop.png 1000w
+            "
+            sizes="
+              (max-width: 768px) 95vw,
+              min(50vw, 575px)
             "
             alt="A business owner at her desk with a laptop and an open planner">
         </div>
@@ -87,10 +91,14 @@
           <div class="feature-media">
             <img 
               srcset="
-              images/feature-goal-builder-desktop.jpg 1200w,
-              images/feature-goal-builder-phones.jpg 680w
+                images/feature-goal-builder-desktop.jpg 1200w,
+                images/feature-goal-builder-phones.jpg 680w
               "
-              src="images/feature-goal-builder.jpg" 
+              src="images/feature-goal-builder-desktop.jpg" 
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
               alt="Growth charts on a laptop and phone beside a cup of tea"
               loading="lazy"
               >
@@ -109,8 +117,12 @@
               images/feature-growth-plan-desktop.jpg 1200w,
               images/feature-growth-plan-phones.jpg 680w
               "
-              src="images/feature-growth-plan.jpg" 
+              src="images/feature-growth-plan-desktop.jpg" 
               alt="An open planner showing the weeks ahead"
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
               loading="lazy"
               >
           </div>
@@ -128,7 +140,11 @@
               images/feature-monday-checkin-desktop.jpg 1200w,
               images/feature-monday-checkin-phones.jpg 680w
               "
-              src="images/feature-monday-checkin.jpg" 
+              src="images/feature-monday-checkin-desktop.jpg" 
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
               alt="Checking a phone over coffee on a Monday morning"
               loading="lazy"
               >
@@ -156,7 +172,11 @@
             images/playbook-reviews-desktop.jpg 1600w,
             images/playbook-reviews-phones.jpg 950w
             "
-            src="images/playbook-reviews.jpg" 
+            src="images/playbook-reviews-desktop.jpg" 
+            sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
             alt="A customer typing a review on their phone"
             loading="lazy"
             >
@@ -172,8 +192,12 @@
               images/playbook-referrals-desktop.jpg 1600w,
               images/playbook-referrals-phones.jpg 950w
               "
-              src="images/playbook-referrals.jpg" 
+              src="images/playbook-referrals-desktop.jpg" 
               alt="A group class stretching together in a yoga studio"
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
               loading="lazy"
               >
             <div class="card-body">
@@ -188,7 +212,7 @@
               images/playbook-rebooking-desktop.jpg 1600w,
               images/playbook-rebooking-phones.jpg 950w
               "
-              src="images/playbook-rebooking.jpg" 
+              src="images/playbook-rebooking-desktop.jpg" 
               alt="A customer at the front desk booking her next visit"
               loading="lazy"
               >
@@ -212,6 +236,10 @@
             "
             src="images/team-workshop.jpg" 
             alt="The Calico Media team planning around a whiteboard"
+            sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
             loading="lazy"
             >
           <div class="cta-body">
