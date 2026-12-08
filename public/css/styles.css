@@ -886,8 +886,6 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .playbook-grid {
-    grid-template-columns: 1fr;
   }
 
   .contact-layout {
@@ -898,7 +896,7 @@ img {
   .footer-grid {
     grid-template-columns: 1fr 1fr;
   }
-}
+
 
 @media (max-width: 480px) {
   h1 {
