@@ -5,16 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calico Media | Growth planning for local businesses</title>
   <meta name="description" content="Calico helps local businesses grow their customer base with specific, measurable, realistic goals and a rapid growth plan you can run every week.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  
 </head>
 <body>
   <header class="site-header site-header--home">
     <div class="container">
       <a class="logo" href="index.html"><span class="logo-mark"></span>Calico Media</a>
-      <nav aria-label="Main">
+
+      <button
+          class="home-nav-toggle"
+          type="button"
+          aria-controls="home-nav"
+          aria-expanded="false"
+          hidden
+        >
+          <span aria-hidden="true">☰</span> Menu
+      </button>
+
+      <nav id="home-nav" aria-label="Main">
         <ul class="nav-links">
           <li><a href="features.html">Features</a></li>
           <li><a href="pricing.html">Pricing</a></li>
@@ -41,7 +50,18 @@
           </div>
         </div>
         <div class="hero-media">
-          <img class="hero-image" src="images/hero-weekly-plan.jpg" alt="A business owner at her desk with a laptop and an open planner">
+          <img 
+            class="hero-image" 
+            src="images/hero-weekly-desktop.webp" 
+            srcset="
+              images/hero-weekly-phones.webp 575w,
+              images/hero-weekly-desktop.webp 1000w
+            "
+            sizes="
+              (max-width: 768px) 95vw,
+              min(50vw, 575px)
+            "
+            alt="A business owner at her desk with a laptop and an open planner">
         </div>
       </div>
     </section>
@@ -69,7 +89,19 @@
 
         <div class="feature-row">
           <div class="feature-media">
-            <img src="images/feature-goal-builder.jpg" alt="Growth charts on a laptop and phone beside a cup of tea">
+            <img 
+              srcset="
+                images/feature-goal-builder-desktop.webp 1200w,
+                images/feature-goal-builder-phones.webp 680w
+              "
+              src="images/feature-goal-builder-desktop.webp" 
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
+              alt="Growth charts on a laptop and phone beside a cup of tea"
+              loading="lazy"
+              >
           </div>
           <div>
             <h3>Goal builder</h3>
@@ -80,7 +112,19 @@
 
         <div class="feature-row feature-row--reverse">
           <div class="feature-media">
-            <img src="images/feature-growth-plan.jpg" alt="An open planner showing the weeks ahead">
+            <img 
+              srcset="
+              images/feature-growth-plan-desktop.webp 1200w,
+              images/feature-growth-plan-phones.webp 680w
+              "
+              src="images/feature-growth-plan-desktop.webp" 
+              alt="An open planner showing the weeks ahead"
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
+              loading="lazy"
+              >
           </div>
           <div>
             <h3>Rapid growth plans</h3>
@@ -91,7 +135,19 @@
 
         <div class="feature-row">
           <div class="feature-media">
-            <img src="images/feature-monday-checkin.jpg" alt="Checking a phone over coffee on a Monday morning">
+            <img 
+              srcset="
+              images/feature-monday-checkin-desktop.webp 1200w,
+              images/feature-monday-checkin-phones.webp 680w
+              "
+              src="images/feature-monday-checkin-desktop.webp" 
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
+              alt="Checking a phone over coffee on a Monday morning"
+              loading="lazy"
+              >
           </div>
           <div>
             <h3>Monday check-ins</h3>
@@ -111,7 +167,19 @@
         </div>
         <div class="playbook-grid">
           <article class="card">
-            <img src="images/playbook-reviews.jpg" alt="A customer typing a review on their phone">
+            <img 
+            srcset="
+            images/playbook-reviews-desktop.webp 1600w,
+            images/playbook-reviews-phones.webp 950w
+            "
+            src="images/playbook-reviews-desktop.webp" 
+            sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
+            alt="A customer typing a review on their phone"
+            loading="lazy"
+            >
             <div class="card-body">
               <span class="card-tag">Reviews</span>
               <h3>Turn happy customers into new ones</h3>
@@ -119,7 +187,19 @@
             </div>
           </article>
           <article class="card">
-            <img src="images/playbook-referrals.jpg" alt="A group class stretching together in a yoga studio">
+            <img 
+              srcset="
+              images/playbook-referrals-desktop.webp 1600w,
+              images/playbook-referrals-phones.webp 950w
+              "
+              src="images/playbook-referrals-desktop.webp" 
+              alt="A group class stretching together in a yoga studio"
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
+              loading="lazy"
+              >
             <div class="card-body">
               <span class="card-tag">Referrals</span>
               <h3>Referral offers people actually use</h3>
@@ -127,7 +207,19 @@
             </div>
           </article>
           <article class="card">
-            <img src="images/playbook-rebooking.jpg" alt="A customer at the front desk booking her next visit">
+            <img 
+              srcset="
+              images/playbook-rebooking-desktop.webp 1600w,
+              images/playbook-rebooking-phones.webp 950w
+              "
+              src="images/playbook-rebooking-desktop.webp" 
+              alt="A customer at the front desk booking her next visit"
+              sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
+              loading="lazy"
+              >
             <div class="card-body">
               <span class="card-tag">Retention</span>
               <h3>Win back the customers you already had</h3>
@@ -141,7 +233,19 @@
     <section class="section">
       <div class="container">
         <div class="cta-band">
-          <img src="images/team-workshop.jpg" alt="The Calico Media team planning around a whiteboard">
+          <img 
+            srcset="
+            images/team-workshop-desktop.webp 2600w,
+            images/team-workshop-phones.webp 1200w
+            "
+            src="images/team-workshop-desktop.webp" 
+            alt="The Calico Media team planning around a whiteboard"
+            sizes="
+                (max-width: 768px) 95vw,
+                45vw
+              "
+            loading="lazy"
+            >
           <div class="cta-body">
             <h2>Set your first goal with us. It takes 45 minutes.</h2>
             <a class="btn" href="contact.html">Book a demo</a>
@@ -188,5 +292,6 @@
       </div>
     </div>
   </footer>
+  <script src="js/home-nav.js"></script>
 </body>
 </html>
