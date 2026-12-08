@@ -1,6 +1,10 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
 
+const loadedAtInput = form.elements.namedItem('formLoadedAt');
+loadedAtInput.value = String(Date.now());
+
+
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
 
@@ -24,6 +28,9 @@ form.addEventListener('submit', async (event) => {
     }
 
     form.reset();
+    
+    loadedAtInput.value = String(Date.now());
+
     statusEl.textContent = "Thanks, we'll be in touch within one business day.";
     statusEl.classList.add('form-status--success');
   } catch (error) {
